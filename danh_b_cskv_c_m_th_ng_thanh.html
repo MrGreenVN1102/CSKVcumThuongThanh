@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Bạ CSKV Cụm Thượng Thanh - Công An Phường Việt Hưng</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        policeNavy: '#0f2942',
+                        policeNavyDark: '#0a1c2e',
+                        policeGold: '#eab308',
+                        policeRed: '#b91c1c',
+                        policeRedBg: '#991b1b',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: white !important;
+            }
+            .print-container {
+                box-shadow: none !important;
+                border: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                width: 100% !important;
+            }
+            .print-table {
+                font-size: 11px !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- Top Header Navigation -->
+    <header class="bg-policeNavy text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center space-x-3">
+                <div class="bg-amber-500 text-policeNavy p-2 rounded-lg flex items-center justify-center font-bold">
+                    <i class="fa-solid fa-shield-halved text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-base sm:text-lg tracking-wide leading-tight text-amber-400">
+                        Danh Bạ CSKV Cụm Thượng Thanh
+                    </h1>
+                    <p class="text-xs text-slate-300">Công An Phường Việt Hưng • TP Hà Nội</p>
+                </div>
+            </div>
+
+            <!-- Search & Action Header Bar -->
+            <div class="flex items-center gap-2 w-full sm:w-auto mt-1 sm:mt-0 no-print">
+                <div class="relative flex-1 sm:w-64">
+                    <input type="text" id="searchInput" onkeyup="filterData()" 
+                        placeholder="Tìm tên, TDP, SĐT..." 
+                        class="w-full bg-slate-800/80 border border-slate-600 text-white placeholder-slate-400 text-sm rounded-lg pl-9 pr-8 py-2 focus:outline-none focus:border-amber-400 transition">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-sm"></i>
+                    <button id="clearSearch" onclick="clearSearch()" class="hidden absolute right-2.5 top-2 text-slate-400 hover:text-white">
+                        <i class="fa-solid fa-circle-xmark text-sm"></i>
+                    </button>
+                </div>
+                <button onclick="window.print()" class="bg-policeRed hover:bg-red-800 text-white text-sm font-medium px-3 py-2 rounded-lg transition flex items-center gap-1.5 whitespace-nowrap shadow-sm">
+                    <i class="fa-solid fa-print"></i>
+                    <span class="hidden sm:inline">In Khổ A4</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-2 sm:px-4 py-4 w-full flex-grow print-container">
+        <!-- Banner Title section -->
+        <div class="bg-gradient-to-r from-policeRedBg via-red-800 to-policeRedBg text-white rounded-xl p-4 sm:p-6 text-center shadow-lg mb-4 border-b-4 border-amber-400">
+            <div class="flex items-center justify-center gap-2 mb-1">
+                <i class="fa-solid fa-star text-amber-400 text-lg sm:text-xl"></i>
+                <h2 class="text-lg sm:text-2xl md:text-3xl font-extrabold uppercase tracking-wide text-amber-300 drop-shadow">
+                    DANH BẠ CẢNH SÁT KHU VỰC CỤM THƯỢNG THANH
+                </h2>
+                <i class="fa-solid fa-star text-amber-400 text-lg sm:text-xl"></i>
+            </div>
+            <p class="text-xs sm:text-sm font-medium uppercase tracking-wider text-slate-200">
+                CÔNG AN PHƯỜNG VIỆT HƯNG • TP HÀ NỘI • TIẾP NHẬN THÔNG TIN & HỖ TRỢ AN NINH TRẬT TỰ
+            </p>
+        </div>
+
+        <!-- Emergency Hotlines section -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5 no-print">
+            <!-- 113 Emergency Call -->
+            <a href="tel:113" class="bg-amber-50 hover:bg-amber-100 border border-amber-300 rounded-xl p-3 flex items-center justify-between transition shadow-sm group">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-lg shadow-sm group-hover:scale-105 transition">
+                        <i class="fa-solid fa-phone-flip"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase font-semibold text-red-700 block">Cảnh sát khẩn cấp</span>
+                        <span class="text-xl font-black text-red-700">113</span>
+                    </div>
+                </div>
+                <span class="bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+                    <i class="fa-solid fa-phone"></i> Gọi ngay
+                </span>
+            </a>
+
+            <!-- CAP Viet Hung Hotline -->
+            <a href="tel:02433838009" class="bg-blue-50 hover:bg-blue-100 border border-blue-200 rounded-xl p-3 flex items-center justify-between transition shadow-sm group">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-base shadow-sm group-hover:scale-105 transition">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs uppercase font-semibold text-blue-900 block">Trực ban CAP Việt Hưng (24/7)</span>
+                        <span class="text-base sm:text-lg font-bold text-blue-900">0243.3838009</span>
+                    </div>
+                </div>
+                <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+                    <i class="fa-solid fa-phone"></i> Gọi ngay
+                </span>
+            </a>
+        </div>
+
+        <!-- Desktop Table View (Visible on Medium+ screens) -->
+        <div class="bg-white rounded-xl shadow-md border border-slate-200 overflow-hidden hidden md:block print:block">
+            <table class="w-full text-left border-collapse print-table">
+                <thead>
+                    <tr class="bg-policeNavy text-white text-xs uppercase font-bold tracking-wider border-b border-slate-300">
+                        <th class="py-3 px-3 text-center w-12 border-r border-slate-700">TT</th>
+                        <th class="py-3 px-4 w-1/4 border-r border-slate-700">Họ & Tên CSKV</th>
+                        <th class="py-3 px-4 w-1/4 border-r border-slate-700">Địa Bàn Phụ Trách</th>
+                        <th class="py-3 px-4 w-1/3 border-r border-slate-700">Tên TDP Cũ / Chi Tiết</th>
+                        <th class="py-3 px-4 text-center">Số Điện Thoại</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody" class="divide-y divide-slate-200 text-sm">
+                    <!-- Dynamic Data Inserted via JS -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Mobile Card List View (Visible on Mobile screens) -->
+        <div id="cardContainer" class="grid grid-cols-1 gap-3 md:hidden print:hidden">
+            <!-- Dynamic Mobile Cards Inserted via JS -->
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResult" class="hidden text-center py-10 bg-white rounded-xl border border-slate-200 my-4">
+            <i class="fa-solid fa-user-slash text-4xl text-slate-300 mb-2"></i>
+            <p class="text-slate-500 font-medium">Không tìm thấy thông tin phù hợp!</p>
+            <p class="text-xs text-slate-400 mt-1">Thử tìm bằng tên CSKV, số điện thoại hoặc số tổ dân phố.</p>
+        </div>
+
+        <!-- Footer Note -->
+        <div class="mt-4 p-4 bg-slate-100 rounded-xl border border-slate-200 text-xs text-slate-600 flex flex-col sm:flex-row sm:justify-between items-start sm:items-center gap-2">
+            <p class="italic">
+                <span class="font-bold text-red-700">* Ghi chú:</span> Khi cần trình báo an ninh trật tự hoặc giải quyết các thủ tục hành chính, nhân dân vui lòng liên hệ trực tiếp CSKV phụ trách địa bàn hoặc gọi SĐT trực ban <a href="tel:02433838009" class="font-bold text-blue-700 hover:underline">0243.3838009</a>.
+            </p>
+            <span class="font-medium text-slate-500 whitespace-nowrap bg-white px-2.5 py-1 rounded border border-slate-200">
+                Cập nhật: Phường Việt Hưng, TP Hà Nội
+            </span>
+        </div>
+    </main>
+
+    <footer class="bg-slate-800 text-slate-400 text-center py-3 text-xs no-print border-t border-slate-700">
+        <p>© Công An Phường Việt Hưng - Quận Long Biên - TP Hà Nội</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white text-xs px-4 py-3 rounded-lg shadow-xl hidden transition-all duration-300 items-center gap-2 z-50 border border-slate-700">
+        <i class="fa-solid fa-circle-check text-green-400 text-base"></i>
+        <span id="toastMessage">Đã sao chép số điện thoại!</span>
+    </div>
+
+    <script>
+        // Official Contact Data Source
+        const contacts = [
+            { id: 1, name: "Bùi Minh Quang", area: "TDP Thượng Thanh 1", detail: "Tổ 13 cũ", phone: "032.864.3767", rawPhone: "0328643767" },
+            { id: 2, name: "Nguyễn Anh Tuấn", area: "TDP Thượng Thanh 2", detail: "Tổ 8 cũ", phone: "097.377.1688", rawPhone: "0973771688" },
+            { id: 3, name: "Nguyễn Duy Hùng", area: "TDP Thượng Thanh 2", detail: "Tổ 11 cũ và số 3 Ngô Gia Tự đến 401 Ngô Gia Tự", phone: "098.799.3886", rawPhone: "0987993886" },
+            { id: 4, name: "Vũ Văn Thắng", area: "TDP Thượng Thanh 3", detail: "Tổ 19,20 cũ", phone: "096.858.6799", rawPhone: "0968586799" },
+            { id: 5, name: "Lê Tuấn Anh", area: "TDP Thượng Thanh 4", detail: "Tổ 22 cũ 529 Ngô Gia Tự đến 797 Ngô Gia Tự", phone: "098.456.3438", rawPhone: "0984563438" },
+            { id: 6, name: "Ngô Mạnh Thức", area: "TDP Thượng Thanh 4", detail: "Tổ 21 cũ", phone: "091.262.6004", rawPhone: "0912626004" },
+            { id: 7, name: "Trịnh Tuấn Anh", area: "TDP Thượng Thanh 5", detail: "Tổ 24 cũ và 799 Ngô Gia Tự đến 987 Ngô Gia Tự", phone: "083.383.8338", rawPhone: "0833838338" },
+            { id: 8, name: "Nguyễn Như Long", area: "TDP Thượng Thanh 6", detail: "Tổ 26 cũ và 989 Ngô Gia Tự đến 1155 Ngô Gia Tự", phone: "097.620.1986", rawPhone: "0976201986" },
+            { id: 9, name: "Lê Thanh Hải", area: "TDP Thượng Thanh 7", detail: "Tổ 18 cũ", phone: "098.124.8696", rawPhone: "0981248696" },
+            { id: 10, name: "Bùi Huy Nam", area: "TDP Thượng Thanh 8", detail: "Tổ 29,30 cũ", phone: "097.256.1997", rawPhone: "0972561997" }
+        ];
+
+        // Render Desktop Table Data
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            if (!tbody) return;
+            tbody.innerHTML = '';
+
+            data.forEach((item, index) => {
+                const tr = document.createElement('tr');
+                tr.className = index % 2 === 0 ? 'bg-white hover:bg-slate-50 transition' : 'bg-slate-50/70 hover:bg-slate-100 transition';
+                tr.innerHTML = `
+                    <td class="py-3 px-3 text-center font-medium text-slate-500 border-r border-slate-200">${item.id}</td>
+                    <td class="py-3 px-4 font-bold text-slate-900 border-r border-slate-200">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-user-shield text-blue-600"></i>
+                            <span>${item.name}</span>
+                        </div>
+                    </td>
+                    <td class="py-3 px-4 font-semibold text-blue-900 border-r border-slate-200">${item.area}</td>
+                    <td class="py-3 px-4 text-slate-600 border-r border-slate-200">${item.detail}</td>
+                    <td class="py-3 px-4 text-center">
+                        <a href="tel:${item.rawPhone}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-emerald-500 text-emerald-700 bg-emerald-50 hover:bg-emerald-600 hover:text-white transition text-xs font-bold shadow-sm">
+                            <i class="fa-solid fa-phone"></i> ${item.phone}
+                        </a>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // Render Mobile Cards
+        function renderCards(data) {
+            const container = document.getElementById('cardContainer');
+            if (!container) return;
+            container.innerHTML = '';
+
+            data.forEach((item) => {
+                const card = document.createElement('div');
+                card.className = 'bg-white rounded-xl p-4 border border-slate-200 shadow-sm relative overflow-hidden';
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-2 border-b border-slate-100 pb-2.5 mb-2.5">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs shrink-0">
+                                #${item.id}
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base leading-tight">${item.name}</h3>
+                                <p class="text-xs font-semibold text-blue-800">${item.area}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-xs text-slate-600 mb-3 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                        <span class="font-semibold text-slate-500 block mb-0.5">Phạm vi phụ trách:</span>
+                        ${item.detail}
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <a href="tel:${item.rawPhone}" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-3 rounded-lg text-center text-sm flex items-center justify-center gap-2 shadow transition active:scale-95">
+                            <i class="fa-solid fa-phone"></i> Gọi ${item.phone}
+                        </a>
+                        <button onclick="copyToClipboard('${item.rawPhone}', '${item.name}')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 p-2.5 rounded-lg text-sm transition" title="Sao chép SĐT">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Filter Functionality
+        function filterData() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const clearBtn = document.getElementById('clearSearch');
+            
+            if (query.length > 0) {
+                clearBtn.classList.remove('hidden');
+            } else {
+                clearBtn.classList.add('hidden');
+            }
+
+            const filtered = contacts.filter(item => {
+                return item.name.toLowerCase().includes(query) ||
+                       item.area.toLowerCase().includes(query) ||
+                       item.detail.toLowerCase().includes(query) ||
+                       item.phone.replaceAll('.', '').includes(query);
+            });
+
+            const noResult = document.getElementById('noResult');
+            if (filtered.length === 0) {
+                noResult.classList.remove('hidden');
+            } else {
+                noResult.classList.add('hidden');
+            }
+
+            renderTable(filtered);
+            renderCards(filtered);
+        }
+
+        function clearSearch() {
+            document.getElementById('searchInput').value = '';
+            filterData();
+        }
+
+        // Copy Phone Number Toast
+        function copyToClipboard(text, name) {
+            const tempInput = document.createElement("input");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            showToast(`Đã chép số ${text} của CSKV ${name}`);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+
+        // Initialize display
+        window.onload = function() {
+            renderTable(contacts);
+            renderCards(contacts);
+        };
+    </script>
+</body>
+</html>
